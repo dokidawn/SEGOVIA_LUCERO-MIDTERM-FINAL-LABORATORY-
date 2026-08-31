@@ -58,6 +58,8 @@ Based on the original wireframes and expanded admin workflows[cite: 1]:
 
 ## Team
 
-> To be added.
+> Aira J. Segovia
+
+> Zyrenne P. Lucero
 
 ```
